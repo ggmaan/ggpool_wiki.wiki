@@ -1,3 +1,3 @@
 [Home](https://github.com/ggmaan/ggpool_wiki/wiki)
-* FAQs
+[FAQs](https://github.com/ggmaan/ggpool_wiki/wiki/FAQs)
 * Troubleshooting
