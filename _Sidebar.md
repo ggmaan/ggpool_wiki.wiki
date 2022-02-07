@@ -1,3 +1,3 @@
-Home
-FAQs
-Troubleshooting
+* Home
+* FAQs
+* Troubleshooting
