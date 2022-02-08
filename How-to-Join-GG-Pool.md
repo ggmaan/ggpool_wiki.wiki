@@ -11,6 +11,7 @@ Make sure the blockchain and your Chia wallet are synced.  This process can take
 ![Wallet Syncing](https://github.com/ggmaan/ggpool_wiki/blob/main/wallet_syncing.png) ![Wallet Synced](https://github.com/ggmaan/ggpool_wiki/blob/main/wiki_images/wallet_synced.png)
 ## Step 3: Request a Mojo
 Before you can create your Plot NFT, you will first need a small amount of Chia, 1 MOJO. Go to https://faucet.chia.net and send 1 mojo to your receive address.  You can find your receive address in the wallets tab.
+![Receive Address](https://github.com/ggmaan/ggpool_wiki/blob/main/receiveaddress.png)
 
 ## Step 4: Create your Plot NFT | Join GG Pool
 Go to the “Pool” tab in the main menu of the Chia App and click on the “Add a Plot NFT” button.
