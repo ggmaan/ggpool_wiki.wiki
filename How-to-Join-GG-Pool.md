@@ -30,6 +30,5 @@ Click on the 3 dots in the Plot NFT that you want to create plots for, and selec
 ### CLI, Madmax or 3rd Party Plotter:  
 Hover your mouse over the question mark in the Plot NFT (i.e. Tan Swordtail), and copy the Pool Contract Address. You will need to specify/apply the Pool Contract Address via the -c argument.
 
-
-Congratulations! You’re now ready to start farming. To monitor the statistics of your farm, you should enter your NFT launcher ID on the GG Pool website. 
+Congratulations! You’re now ready to start farming. To monitor the statistics of your farm, you should enter your Plot NFT launcher ID on the GG Pool website. 
 
