@@ -11,14 +11,14 @@ Before you can create your Plot NFT, you will first need a small amount of Chia,
 
 ## Step 4: Create your Plot NFT | Join GG Pool
 Go to the “Pool” tab in the main menu of the Chia App and click on the “Add a Plot NFT” button.
-Connect to pool by using any of the following addresses
+**Connect to pool** by using any of the following addresses
 * (North America) [https://us1.ggpool.org](https://us1.ggpool.org)
 * (Europe) [https://euro1.ggpool.org](https://euro1.ggpool.org)
 * (Asia) [https://asia1.ggpool.org](https://asia1.ggpool.org)
 
 All three URLs connect to the same GG pool.  We suggest selecting the URL closest to your region. Make sure you don’t have a trailing slash **/** when you enter it in the Chia GUI or CLI.
 
-Click Create, and wait for confirmation (it may take a several minutes)
+**Click Create**, and wait for confirmation (it may take a several minutes)
 
 In the “Pool” section of the Chia App you will see your generated Pool NFT (Tan Swordtail).
 
@@ -30,5 +30,5 @@ Click on the 3 dots in the Plot NFT that you want to create plots for, and selec
 ### CLI, Madmax or 3rd Party Plotter:  
 Hover your mouse over the question mark in the Plot NFT (i.e. Tan Swordtail), and copy the Pool Contract Address. You will need to specify/apply the Pool Contract Address via the -c argument.
 
-Congratulations! You’re now ready to start farming. To monitor the statistics of your farm, you should enter your Plot NFT launcher ID on the GG Pool website. 
+**Congratulations!** You’re now ready to start farming. To monitor the statistics of your farm, you should enter your Plot NFT launcher ID on the GG Pool website. 
 
