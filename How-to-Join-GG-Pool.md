@@ -30,9 +30,9 @@ In the “Pool” section of the Chia App you will see your generated Pool NFT (
 Now that you created your Plot NFT you are ready to start plotting.  We recommend using MadMax Plotter; however, you can use the Chia app to plot.
 
 ### Chia App to Plot: 
-Click on the 3 dots in the Plot NFT that you want to create plots for, and select "Add a Plot". This will select this Plot NFT in the plotting screen. 
+Click on the 3 dots in the Plot NFT that you want to create plots for, and select "Add a Plot". 
 ### CLI, Madmax or 3rd Party Plotter:  
-Hover your mouse over the question mark in the Plot NFT (i.e. Tan Swordtail), and copy the Pool Contract Address. You will need to specify/apply the Pool Contract Address via the -c argument.
+Hover your mouse over the question mark to the right of the Plot NFT (i.e. Tan Swordtail), and copy the Pool Contract Address. You will need to specify/apply the Pool Contract Address via the -c argument.
 
-**Congratulations!** You’re now ready to start farming. To monitor the statistics of your farm, you should enter your Plot NFT launcher ID on the GG Pool website. 
+**Congratulations!** You are now ready to start farming. To monitor the statistics of your farm, you should enter your Plot NFT launcher ID on the GG Pool website. 
 
