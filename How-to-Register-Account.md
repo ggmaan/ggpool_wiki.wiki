@@ -1,4 +1,4 @@
-# Changing Pools is as easy and clicking a button!
+# Create a GGPool Account
 
 GGPool account is optional; it simply make it easier for you to visit your farm.
 
