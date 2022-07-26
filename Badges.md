@@ -1,6 +1,6 @@
 **Badges that actually earn you XCH!**
 
-Each badge is worth a small amount of XCH and they are earned through several ways (see below).  To claim XCH from badges, simply login to your farm, and click on the badge (they never expire).
+Each badge is worth a small amount of XCH and it can earned through several ways (see below).  To claim XCH from badges, simply login to your farm, and click on the badge (they never expire).
 
 ### Badge Boost
 ![badgeboost](https://user-images.githubusercontent.com/95989030/180963253-5c2dd5f0-6065-4c93-8ca6-fed56fd311c2.png)
