@@ -2,7 +2,7 @@
 
 Each badges are worth a small amount of XCH and they are earned through several ways (see below).  To claim XCH from badges, simply login to your farm, and click on the badge (they never expire).
 
-## Badge Boost
+### Badge Boost
 Badge boost multiplies your badge earned for that period.
 
 ### Loyalty badge
