@@ -6,5 +6,6 @@ Welcome to the ggpool_wiki wiki!
 * [Change Pool](https://github.com/ggmaan/ggpool_wiki/wiki/Changing-Pools)
 * [How to Register Account](https://github.com/ggmaan/ggpool_wiki/wiki/How-to-Register-Account)
 * [Farming & Monitoring](https://github.com/ggmaan/ggpool_wiki/wiki/Farming-&-Monitoring)
+* [Badges](https://github.com/ggmaan/ggpool_wiki/wiki/Badges)
 * [FAQs](https://github.com/ggmaan/ggpool_wiki/wiki/FAQs)
 * [Troubleshooting](https://github.com/ggmaan/ggpool_wiki/wiki/Troubleshooting)
