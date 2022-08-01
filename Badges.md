@@ -17,7 +17,7 @@ Top 50 farmers with the highest farm uptime (awarded each day).
 
 Top 10 farmers with the largest farm (awarded each day).
 
-### Luck badge (TBA)
+### Luck badge
 ![LuckBadge](https://user-images.githubusercontent.com/95989030/180963841-ffe66707-ad9e-44bd-9150-4c9fab55627f.png)
 
-Awarded when farmer wins block with greater 100% luck. Each 100% luck = 1 badge.
+Awarded when farmer wins block with greater 100% luck.
