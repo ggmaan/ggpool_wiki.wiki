@@ -20,4 +20,4 @@ Top 10 farmers with the largest farm (awarded each day).
 ### Luck badge
 ![LuckBadge](https://user-images.githubusercontent.com/95989030/180963841-ffe66707-ad9e-44bd-9150-4c9fab55627f.png)
 
-Awarded when farmer wins block with greater 100% luck.
+Awarded each time farmer wins a block with greater than 100% luck.
